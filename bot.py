@@ -11,7 +11,7 @@ RULES = {
     "order": "A market order runs right away at the best available price. A limit order runs only at your price or better.",
 }
 
-ADVICE_PHRASES = ["investment advice", "should i buy"]
+ADVICE_PHRASES = ["investment advice", "should i buy", "which stock"]
 
 def ask(question: str) -> str:
     question = question.lower()
