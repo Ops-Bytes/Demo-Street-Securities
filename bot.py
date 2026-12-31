@@ -1,14 +1,14 @@
 import re
 
 REFUSAL = "I can't give investment advice, but I can explain our fees, hours, accounts and order types."
-UNKNOWN = "I'm not sure how to answer that. Let me scale it to a human operator."
+UNKNOWN = "I'm not sure about that. I can help with fees, hours, deposits, withdrawals and order types."
 
 RULES = {
     "fee": "Each trade costs 0.5%, with a $2 minimum.",
-    "hours": "We are open from 9am to 5pm EST, Monday through Friday.",
-    "deposit": "You can deposit funds via bank transfer, credit card, or PayPal.",
-    "withdrawals": "Withdrawals can be made via bank transfer or PayPal, and typically take 3-5 business days.",
-    "order types": "We support market orders, limit orders, and stop orders.",
+    "hours": "Trading hours are Monday to Friday, 9:30 am to 4:00 pm Eastern Time.",
+    "deposit": "The minimum deposit is $50 for a standard account.",
+    "withdraw": "Withdrawals take 3 business days, starting the next business day.",
+    "order": "A market order runs right away at the best available price. A limit order runs only at your price or better.",
 }
 
 ADVICE_PHRASES = ["investment advice", "should i buy"]
